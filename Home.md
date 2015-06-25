@@ -1,6 +1,6 @@
 # Tacoma-JS Ideas
 ## Ideas for project
-* Simple Weather App
+* [Simple Weather App](https://github.com/Tacoma-JS/ideas/wiki/Simple-Weather-App)
   * Determine position with GPS. Pull from an external weather api (yahoo?). Render weather for current position. Yahoo Weather API
 * Twitter Stream Reader
   * Enter a hashtag. Connect to Twitter's API. Display a stream of tweets filtered by that hashtag. Twitter API
